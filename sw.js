@@ -1,4 +1,4 @@
-const CACHE = 'snake-pwa-v2';
+const CACHE = 'snake-pwa-v3';
 const ASSETS = [
   './',
   './index.html',
