@@ -1,8 +1,11 @@
-const CACHE = 'snake-pwa-v1';
+const CACHE = 'snake-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './icons/IMG_1817.png',
+  './icons/IMG_1820.png',
+  './icons/IMG_1819.png',
   './icons/icon.svg',
   './icons/icon-maskable.svg'
 ];
