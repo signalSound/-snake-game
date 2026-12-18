@@ -9,9 +9,10 @@
 | `index.html` | 游戏页面（英文界面，含全部玩法逻辑） |
 | `manifest.json` | PWA 清单：名称、图标、独立窗口显示、主题色等 |
 | `sw.js` | Service Worker：离线缓存，断网也能打开游戏 |
-| `icons/icon-192.png` | 192×192 应用图标 |
-| `icons/icon-512.png` | 512×512 应用图标 |
-| `icons/icon-512-maskable.png` | 512×512 自适应（maskable）图标 |
+| `icons/icon.svg` | 运行时通用应用图标（矢量，浏览器/商店运行时使用） |
+| `icons/icon-maskable.svg` | 自适应（maskable）图标，预留安全裁切边距 |
+
+> Microsoft Store 的商店展示图标（PNG 尺寸要求）需在 Partner Center 提交时单独上传；仓库内的 SVG 供网页与 PWA 运行时使用。
 
 ## 本地测试
 
@@ -23,7 +24,7 @@ Service Worker 只在 `localhost` 或 HTTPS 下生效。本地直接双击 `inde
 
 - **GitHub Pages**：新建仓库 → 上传文件 → Settings → Pages → 选择主分支，得到 `https://用户名.github.io/仓库名/`
 - **Netlify**：拖拽文件夹到 Netlify Drop，直接获得 HTTPS 链接
-- **Vercel**：导入 GitHub 仓库或上传目录，获得 HTTPS 链接。
+- **Vercel**：导入仓库或上传目录，获得 HTTPS 链接。
 
 确认手机和电脑都能通过该链接打开游戏。
 
